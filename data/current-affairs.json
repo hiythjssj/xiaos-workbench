@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T05:03:22.497632+00:00",
+  "updated_at": "2026-11-27T05:02:43.357381+00:00",
   "sources": [
     "中国政府网·政策",
     "中国政府网·要闻",
@@ -9,14 +9,18 @@
   "source_stats": {
     "中国政府网·政策": 7,
     "中国政府网·要闻": 0,
-    "新华网·时政": 18,
-    "新华网·时政联播": 2
+    "新华网·时政": 14,
+    "新华网·时政联播": 3
   },
   "filter": "近14天 + 公考价值筛选 + 事件级去重",
   "daily_picks": {
+    "2026-11-27": [
+      "99c812075aeb",
+      "03ae2fd3dcd8",
+      "90d99b8119fc"
+    ],
     "2026-11-26": [
-      "bc73cb1c6698",
-      "6554dd259dc5"
+      "2be1a7879622"
     ],
     "2026-11-25": [
       "67a51d07921e",
@@ -43,8 +47,7 @@
       "3d491515f697"
     ],
     "2026-11-19": [
-      "691e98d66577",
-      "9feb2fef142a"
+      "691e98d66577"
     ],
     "2026-11-17": [
       "f14cb0eaf0bc"
@@ -57,37 +60,60 @@
     ],
     "2026-11-13": [
       "5f85ec8e6a0a"
-    ],
-    "2026-11-12": [
-      "6bd2e44f1170"
     ]
   },
   "items": [
     {
-      "id": "bc73cb1c6698",
-      "date": "2026-11-26",
+      "id": "99c812075aeb",
+      "date": "2026-11-27",
       "category": "时政要闻",
       "source": "新华网·时政联播",
       "source_priority": 3,
-      "title": "加强新一代通信网规划建设 三部门印发实施方案",
+      "title": "李强主持召开国务院常务会议",
       "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
       "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“时政要闻”相关规范表述。",
       "essay_material": "申论积累：中国式现代化、国家治理与高质量发展。可从背景、举措、意义三个角度整理。",
-      "score": 3,
-      "url": "https://www.news.cn/politics/20261126/9fe827a2d98741acb60f62d36ba89cf7/c.html"
+      "score": 4,
+      "url": "https://www.news.cn/politics/20261127/ee1869cebf1e48839d3d6d8e51a99ee6/c.html"
     },
     {
-      "id": "6554dd259dc5",
-      "date": "2026-11-26",
+      "id": "90d99b8119fc",
+      "date": "2026-11-27",
+      "category": "时政要闻",
+      "source": "新华网·时政联播",
+      "source_priority": 3,
+      "title": "国务院任免国家工作人员（2026年11月27日）",
+      "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
+      "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“时政要闻”相关规范表述。",
+      "essay_material": "申论积累：中国式现代化、国家治理与高质量发展。可从背景、举措、意义三个角度整理。",
+      "score": 4,
+      "url": "https://www.news.cn/politics/20261127/3fd46c9152ca41488f30c6e7ec9a7e62/c.html"
+    },
+    {
+      "id": "03ae2fd3dcd8",
+      "date": "2026-11-27",
       "category": "社会民生",
       "source": "新华网·时政联播",
       "source_priority": 3,
-      "title": "提振精神士气 汇聚奋进力量——“强国复兴有我”群众性主题宣传教育活动扎实开展",
+      "title": "新版九年级教材有多处错误？全国教育辟谣平台：网传均为盗版，正版尚未出版",
       "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
       "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“社会民生”相关规范表述。",
       "essay_material": "申论积累：保障和改善民生、公共服务与社会治理。可从背景、举措、意义三个角度整理。",
       "score": 2,
-      "url": "https://www.news.cn/politics/20261126/20891b584c8841208331b9361cb934dd/c.html"
+      "url": "https://www.news.cn/politics/20261127/ce221c1fd7fa4262af534229765edb18/c.html"
+    },
+    {
+      "id": "2be1a7879622",
+      "date": "2026-11-26",
+      "category": "生态文明",
+      "source": "新华网·时政",
+      "source_priority": 3,
+      "title": "不燥不冷灰尘少——胶东半岛绿色取暖见闻",
+      "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
+      "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“生态文明”相关规范表述。",
+      "essay_material": "申论积累：绿色发展与生态文明建设。可从背景、举措、意义三个角度整理。",
+      "score": 2,
+      "url": "https://www.news.cn/local/20261126/7f527a5be4e642ba9d33fabd9550d97c/c.html"
     },
     {
       "id": "67a51d07921e",
@@ -100,13 +126,7 @@
       "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“经济发展”相关规范表述。",
       "essay_material": "申论积累：高质量发展、扩大内需与现代化产业体系。可从背景、举措、意义三个角度整理。",
       "score": 3,
-      "url": "https://www.news.cn/politics/20261125/68adbd2d4d0d4d1eb88988b0a52f06b9/c.html",
-      "also_sources": [
-        {
-          "source": "新华网·时政",
-          "url": "https://www.news.cn/legal/20261125/a4ce40da4b97416ea8d059ccef8a86a0/c.html"
-        }
-      ]
+      "url": "https://www.news.cn/politics/20261125/68adbd2d4d0d4d1eb88988b0a52f06b9/c.html"
     },
     {
       "id": "82d545c8a0d8",
@@ -135,23 +155,17 @@
       "url": "https://www.gov.cn/202611/content_7087264.htm"
     },
     {
-      "id": "b1835662ee7b",
+      "id": "df62daa37ba3",
       "date": "2026-11-25",
       "category": "科技创新",
       "source": "新华网·时政",
       "source_priority": 3,
-      "title": "神二十四乘组进驻“天宫” 中外航天员首次“太空握手”",
+      "title": "神舟二十四号丨神二十四乘组进驻“天宫” 中外航天员首次“太空握手”",
       "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
       "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“科技创新”相关规范表述。",
       "essay_material": "申论积累：科技创新、新质生产力与高质量发展。可从背景、举措、意义三个角度整理。",
       "score": 2,
-      "url": "https://www.news.cn/photo/20261125/403bcd609811456cb85651e125d4349d/c.html",
-      "also_sources": [
-        {
-          "source": "新华网·时政",
-          "url": "https://www.news.cn/politics/20261125/df4c2ae532154c3fadd8495bca28a076/c.html"
-        }
-      ]
+      "url": "https://www.news.cn/politics/20261125/df4c2ae532154c3fadd8495bca28a076/c.html"
     },
     {
       "id": "99be9b30eabc",
@@ -178,19 +192,6 @@
       "essay_material": "申论积累：绿色发展与生态文明建设。可从背景、举措、意义三个角度整理。",
       "score": 2,
       "url": "https://www.news.cn/legal/20261125/032d339899894c2ba77f0c784ead8e69/c.html"
-    },
-    {
-      "id": "cabc160ad153",
-      "date": "2026-11-25",
-      "category": "科技创新",
-      "source": "新华网·时政",
-      "source_priority": 3,
-      "title": "交银金融科技有限公司原副总裁王浩被开除党籍和公职",
-      "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
-      "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“科技创新”相关规范表述。",
-      "essay_material": "申论积累：科技创新、新质生产力与高质量发展。可从背景、举措、意义三个角度整理。",
-      "score": 2,
-      "url": "https://www.news.cn/legal/20261125/26a9e34539b645bf85f597fe6122f1cc/c.html"
     },
     {
       "id": "10a454391256",
@@ -323,19 +324,6 @@
       "url": "https://www.news.cn/politics/20261119/b9ab6d0425f743dd8c09621e81c55600/c.html"
     },
     {
-      "id": "9feb2fef142a",
-      "date": "2026-11-19",
-      "category": "科技创新",
-      "source": "新华网·时政",
-      "source_priority": 3,
-      "title": "党的创新理论海外研究专家在京探寻“中国之道”",
-      "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
-      "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“科技创新”相关规范表述。",
-      "essay_material": "申论积累：科技创新、新质生产力与高质量发展。可从背景、举措、意义三个角度整理。",
-      "score": 2,
-      "url": "https://www.news.cn/politics/20261119/00d3c64540f74a28bdee59542d0ce0f3/c.html"
-    },
-    {
       "id": "f14cb0eaf0bc",
       "date": "2026-11-17",
       "category": "科技创新",
@@ -386,19 +374,6 @@
       "essay_material": "申论积累：中国式现代化、国家治理与高质量发展。可从背景、举措、意义三个角度整理。",
       "score": 4,
       "url": "https://www.news.cn/politics/20261113/4d08273d65604af4b72f51277c1d53b2/c.html"
-    },
-    {
-      "id": "6bd2e44f1170",
-      "date": "2026-11-12",
-      "category": "时政要闻",
-      "source": "新华网·时政",
-      "source_priority": 3,
-      "title": "国务院任免国家工作人员（11月12日）",
-      "summary": "权威来源近期发布。建议结合原文核对政策表述、重要数字和发布主体。",
-      "exam_point": "行测关注：发布主体、时间、制度名称、核心举措、重要数字，以及“时政要闻”相关规范表述。",
-      "essay_material": "申论积累：中国式现代化、国家治理与高质量发展。可从背景、举措、意义三个角度整理。",
-      "score": 4,
-      "url": "https://www.news.cn/politics/20261112/4294c16154a240ceb6988caf908ce6af/c.html"
     }
   ]
 }
